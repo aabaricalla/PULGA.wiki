@@ -21,6 +21,7 @@ Bienvenido a la documentación oficial de **`PULGA`** (*Protein-guided Unreferen
 | [Flujo Técnico y Metodología](ES-Flujo-Tecnico-y-Metodologia) | Arquitectura completa (`WORKFLOW`), vistas `nf-metro`, matriz de procesos, curación BAM, anotación dual y **BUSCOrg** |
 | [Bases de Datos (MITOS2 y DIAMOND)](ES-Bases-de-Datos-MITOS2-y-DIAMOND) | Construcción y checksums de `Metazoa_RefSeq235` (Zenodo) + actualización incremental con **DIAMOND v2.2.9 `--append`** |
 | [Desarrollo, Scripts y Tests](ES-Desarrollo-Scripts-y-Tests) | Utilidades offline en `bin/`, suite de minería/cohorte en `scripts/` y pruebas unitarias (`unittest`) |
+| [Licencias y Publicaciones](ES-Licencias-y-Publicaciones) | Registro completo de licencias de software, notas legales (Medaka/GPL) y publicaciones científicas con DOIs |
 
 ---
 
@@ -35,3 +36,4 @@ Bienvenido a la documentación oficial de **`PULGA`** (*Protein-guided Unreferen
 | [Workflow and Methodology](EN-Workflow-and-Methodology) | Complete architecture (`WORKFLOW`), `nf-metro` stage maps, process matrix, BAM curation, dual annotation, and **BUSCOrg** |
 | [Reference Databases (MITOS2 and DIAMOND)](EN-Reference-Databases-MITOS2-and-DIAMOND) | `Metazoa_RefSeq235` construction & Zenodo checksums + incremental **DIAMOND v2.2.9 `--append`** updates |
 | [Development, Scripts and Tests](EN-Development-Scripts-and-Tests) | Offline utilities in `bin/`, mining & cohort suite in `scripts/`, and automated unit tests (`unittest`) |
+| [Licenses and Citations](EN-Licenses-and-Citations) | Complete software license matrix, legal notes (Medaka/GPL), and verified scientific citations with DOIs |

@@ -10,6 +10,7 @@
 - [Flujo Técnico y Metodología](ES-Flujo-Tecnico-y-Metodologia)
 - [Bases de Datos (MITOS2 y DIAMOND)](ES-Bases-de-Datos-MITOS2-y-DIAMOND)
 - [Desarrollo, Scripts y Tests](ES-Desarrollo-Scripts-y-Tests)
+- [Licencias y Publicaciones](ES-Licencias-y-Publicaciones)
 
 ---
 
@@ -21,6 +22,7 @@
 - [Workflow and Methodology](EN-Workflow-and-Methodology)
 - [Reference Databases (MITOS2 and DIAMOND)](EN-Reference-Databases-MITOS2-and-DIAMOND)
 - [Development, Scripts and Tests](EN-Development-Scripts-and-Tests)
+- [Licenses and Citations](EN-Licenses-and-Citations)
 
 ---
 
